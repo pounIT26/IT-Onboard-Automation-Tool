@@ -1,0 +1,10 @@
+Username,Email,FirstName,LastName,Department,StartDate,TempPassword,Status
+sjohnson6,sjohnson6@example.com,Sarah,Johnson,Marketing,2026-03-10,ChangeMe2026,Ready
+jlee2,jlee2@example.com,James,Lee,Engineering,2026-03-10,ChangeMe2026,Ready
+dkim2,dkim2@example.com,David,Kim,Finance,2026-03-11,ChangeMe2026,Ready
+msantos2,msantos2@example.com,Maria,Santos,HR,2026-03-11,ChangeMe2026,Ready
+abrown4,abrown4@example.com,Alex,Brown,IT,2026-03-12,ChangeMe2026,Ready
+mnguyen6,mnguyen6@example.com,Minh,Nguyen,IT,2026-03-13,ChangeMe2026,Ready
+mnguyen7,mnguyen7@example.com,Mike,Nguyen,IT,2026-03-13,ChangeMe2026,Ready
+mnguyen8,mnguyen8@example.com,Mary,Nguyen,IT,2026-03-14,ChangeMe2026,Ready
+sjohnson7,sjohnson7@example.com,Sam,Johnson,Marketing,2026-03-15,ChangeMe2026,Ready
